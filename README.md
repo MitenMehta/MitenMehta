@@ -22,7 +22,7 @@ keep the receipts, and leave whenever you want.
 
 - **S.O.V.E.R.E.I.G.N AI framework** — live at [mitenmehta.com](https://mitenmehta.com).
 - **3 published books · S.O.V.E.R.E.I.G.N AI forthcoming** —
-  *Trust in the Age of Agentic AI Economy*;
+  [*Trust in the Age of Agentic AI Economy*](https://a.co/d/08DobTaN);
   *Product Management in the Agentic AI Era*;
   *S.O.V.E.R.E.I.G.N AI* forthcoming — launch event at Davos, January 2027;
   publication spring 2027 (sovereignaibrief.com).
