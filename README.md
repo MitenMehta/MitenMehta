@@ -68,5 +68,5 @@ Elsewhere: [LinkedIn](https://www.linkedin.com/in/mitenmehta) ·
 
 ---
 
-Views expressed are my own and do not represent any employer or organisation
+Views expressed here are my own and do not represent any employer or organisation
 I am affiliated with.
